@@ -1,0 +1,67 @@
+//! Footer Styles
+
+.footer {
+  width: 100%;
+
+  padding: 30px 0;
+  margin-top: 25px;
+  background-color: $colorPrimary;
+
+  //! Footer ContentStyles
+  &__content {
+    width: 1200px;
+    margin: 0 auto;
+    @include centerizeTag(space-between);
+    &-pic {
+      @include centerizeTag();
+      flex-direction: column;
+      gap: 20px;
+    }
+    &-img {
+      width: 150px;
+    }
+    &-sublogo {
+      color: $colorWhite;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    &-list,
+    &-copy {
+      display: flex;
+      gap: 25px;
+      font-size: $fontSizeDefault;
+      color: $colorSubtitle;
+      font-weight: bold;
+    }
+    &-link {
+      cursor: pointer;
+    }
+    &-socialmedia {
+      @include centerizeTag();
+      gap: 15px;
+    }
+    &-social {
+      width: 45px;
+      height: 45px;
+      background-color: $colorBg;
+      border-radius: 5px;
+      @include centerizeTag();
+      box-shadow: 0 0 5px $colorShadow;
+      transition: all 541ms ease;
+
+      &:hover {
+        cursor: pointer;
+        transform: translateY(-5px);
+        .footer__content-icon {
+          transform: rotateY(360deg);
+          color: $colorSecondaryLight;
+        }
+      }
+    }
+    &-icon {
+      color: $colorWhite;
+      font-size: 20px;
+      transition: all 541ms ease;
+    }
+  }
+}

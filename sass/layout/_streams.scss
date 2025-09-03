@@ -1,0 +1,125 @@
+//!  Streams Styles
+.streams {
+  width: 100%;
+  margin-top: 35px;
+
+  //!  Streams Content Styles
+  &__content {
+    width: $mainWidth;
+    margin: 0 auto;
+    &-main {
+      @include centerizeTag(space-between);
+      margin-top: 15px;
+      height: 500px;
+    }
+    &-left {
+      height: 100%;
+      background-color: $colorPrimary;
+      width: 70%;
+      border-radius: 10px;
+      padding: 15px;
+      position: relative;
+      overflow: hidden;
+    }
+    &-pic {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+
+      &-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: all 647ms ease-in;
+      }
+      &:hover {
+        .streams__content-cover {
+          top: 0%;
+        }
+        .streams__content-pic-img {
+          transform: scale(1.1);
+        }
+      }
+    }
+    &-cover {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, #4375b2 39%, #a43337 100%);
+      @include centerizeTag();
+      font-size: 60px;
+      color: $colorWhite;
+      letter-spacing: 14px;
+      font-weight: bold;
+      position: absolute;
+      right: 0;
+      top: 100%;
+      opacity: 0.7;
+      transition: all 647ms ease-in;
+    }
+    &-right {
+      height: 100%;
+      width: 28%;
+    }
+    &-item {
+      width: 100%;
+      height: 49%;
+      background-color: $colorPrimary;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      padding: 15px;
+      position: relative;
+      cursor: pointer;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    }
+    &-text {
+      position: absolute;
+      top: 25px;
+      left: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    &-title {
+      font-size: 13px;
+      color: $colorWhite;
+      font-weight: bold;
+    }
+    &-subtitle {
+      font-size: $fontSizeSm;
+      color: $colorWhite;
+      font-weight: bold;
+    }
+    &-play {
+      width: 40px;
+      height: 40px;
+      background-color: $colorSecondary;
+      border-radius: 100%;
+      @include centerizeTag();
+      @include positionCenter();
+      box-shadow: 0 0 15px $colorShadow;
+      &-icon {
+        color: $colorWhite;
+        font-size: $fontSizeDefault;
+      }
+    }
+    &-discount {
+      width: 250px;
+      height: 55px;
+      background-color: $colorDiscount;
+      clip-path: polygon(22% 0, 78% 0, 100% 100%, 0 100%);
+      @include centerizeTag();
+      font-weight: bold;
+      position: absolute;
+      top: 12px;
+      right: -64px;
+      transform: rotate(33deg);
+    }
+  }
+}

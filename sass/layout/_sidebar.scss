@@ -1,0 +1,161 @@
+//! Sidebar Styles
+.sidebar {
+  width: 17%;
+  background-color: $colorPrimary;
+  padding-bottom: 15px;
+  height: 100%;
+  position: sticky;
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 15px 0;
+  //! Playtoo Sidebar Section Styles
+  &__playtoo {
+    @include centerizeTag();
+    flex-direction: column;
+    padding: 25px;
+    &-img {
+      width: 55%;
+      cursor: pointer;
+    }
+    &-text {
+      color: $colorWhite;
+      font-size: 35px;
+      font-family: $fontRubik;
+      margin-top: 15px;
+    }
+  }
+  //! Filter Sidebar Section Styles
+  &__filter {
+    border-bottom: 3px solid $colorBlack;
+    &-title {
+      width: 95%;
+      padding: 20px;
+      background-color: $colorSecondary;
+      border-radius: 0 5px 5px 0;
+    }
+    &-text {
+      color: $colorWhite;
+      display: block;
+      text-align: right;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+    &-list {
+      width: 100%;
+    }
+    &-items {
+      width: 80%;
+      margin: 15px auto;
+    }
+    &-item {
+      width: 100%;
+      padding: 10px 0;
+      @include centerizeTag(flex-start);
+      opacity: 0.6;
+      gap: 10px;
+      color: $colorFilter;
+      transition: all 350ms ease-in;
+      cursor: pointer;
+      &:hover {
+        color: $colorWhite;
+        opacity: 1;
+      }
+    }
+    &-icon {
+      width: 45px;
+      height: 50px;
+      background: url(/public/images/sidebar-slider.png) no-repeat;
+      background-size: cover;
+      &--1 {
+        background-position: -43px 0;
+      }
+      &--2 {
+        background-position: 0 0;
+      }
+      &--3 {
+        background-position: -158px 0;
+      }
+      &--4 {
+        background-position: -80px 0;
+      }
+      &--5 {
+        background-position: -117px 0;
+      }
+    }
+    &-description {
+      font-size: 14px;
+      font-weight: 600;
+    }
+  }
+  //! Friends Sidebar Section Styles
+  &__friends {
+    padding: 25px 0;
+    &-content {
+      width: 80%;
+      margin: 10px auto;
+    }
+    &-title {
+      width: 100%;
+      color: $colorWhite;
+    }
+    &-items {
+      margin-top: 15px;
+    }
+    &-item {
+      width: 100%;
+      @include centerizeTag(space-between);
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+    &-info {
+      @include centerizeTag(flex-start);
+      gap: 15px;
+    }
+    &-image {
+      width: 40px;
+      height: 40px;
+      border: 1px solid $colorWhite;
+      border-radius: 100%;
+    }
+    &-pic {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    &-text {
+      color: $colorFilter;
+      font-size: 14px;
+    }
+    &-box {
+      width: 60px;
+      @include centerizeTag();
+    }
+    &-icon {
+      color: $colorFilter;
+    }
+    &-circle {
+      width: 12px;
+      height: 12px;
+      background-color: green;
+      border-radius: 100%;
+    }
+  }
+  //! Rocket Sidebar Section Styles
+  &__rocket {
+    width: 80%;
+    margin: 15px auto;
+    overflow: hidden;
+    transition: all 300ms ease-in;
+    &:hover {
+      border: 2px solid $colorSecondary;
+      padding: 4px;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+    &-pic {
+      width: 100%;
+      border-radius: 10px;
+    }
+  }
+}

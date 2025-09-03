@@ -1,0 +1,14 @@
+@mixin centerizeTag($justify: center, $alignItems: center) {
+  display: flex;
+  align-items: $alignItems;
+  justify-content: $justify;
+}
+
+@mixin positionCenter() {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+}

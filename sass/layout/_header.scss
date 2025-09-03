@@ -1,0 +1,94 @@
+//! Header Styles
+
+.header {
+  width: 100%;
+  height: 60px;
+
+  //! Header Content Styles
+  &__content {
+    padding: 10px 0;
+    width: $mainWidth;
+    margin: 0 auto;
+    height: 100%;
+    @include centerizeTag(flex-end);
+    gap: 8px;
+    &-search {
+      display: flex;
+      position: relative;
+    }
+    &-input {
+      height: 100%;
+      background-color: $colorPrimary;
+      color: $colorWhite;
+      padding: 10px 25px;
+      border-radius: 20px;
+      border: none;
+      font-size: $fontSizeSm;
+      width: 400px;
+      outline: none;
+    }
+    &-circle {
+      width: 35px;
+      height: 35px;
+      background-color: #0761dc;
+      color: #fff;
+      border-radius: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: -1px;
+      right: 0px;
+      cursor: pointer;
+    }
+
+    &-bell {
+      width: 45px;
+      height: 100%;
+      @include centerizeTag();
+      position: relative;
+      cursor: pointer;
+
+      &-icon {
+        font-size: 25px;
+        color: $colorWhite;
+      }
+      &-circle {
+        width: 20px;
+        height: 20px;
+        background-color: $colorSecondary;
+        color: $colorWhite;
+        @include centerizeTag();
+        border-radius: 100%;
+        font-size: 10px;
+        position: absolute;
+        top: -2px;
+        right: 1px;
+      }
+    }
+    &-user {
+      @include centerizeTag();
+      gap: 8px;
+
+      &-text {
+        display: flex;
+        color: $colorWhite;
+        font-weight: bold;
+        text-transform: uppercase;
+      }
+      &-pic {
+        width: 45px;
+        height: 45px;
+        border-radius: 100%;
+        border: 1px solid $colorSecondary;
+        padding: 1px;
+        cursor: pointer;
+      }
+      &-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+//!  Titles Styles
+.dev-title {
+  @include centerizeTag(space-between);
+
+  &__list {
+    @include centerizeTag();
+    gap: 25px;
+  }
+  &__item {
+    font-size: $fontSizeDefault;
+    color: $colorWhite;
+    font-weight: bold;
+    padding-top: 10px;
+    cursor: pointer;
+    &.active {
+      color: $colorSecondary;
+      border-top: 2px solid $colorSecondary;
+    }
+  }
+  &__btns {
+    @include centerizeTag();
+    gap: 10px;
+  }
+  &__btn {
+    width: 40px;
+    height: 40px;
+    color: $colorWhite;
+    @include centerizeTag();
+    border-radius: 6px;
+    cursor: pointer;
+
+    &.active {
+      background-color: $colorSecondary;
+    }
+  }
+}
